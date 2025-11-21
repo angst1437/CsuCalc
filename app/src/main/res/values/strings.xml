@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CSU_calc</string>
+    <string name="_0">0</string>
+    <string name="c">C</string>
+    <string name="backspace"><![CDATA[<-]]></string>
+    <string name="percent">%</string>
+    <string name="divide">/</string>
+    <string name="_7">7</string>
+    <string name="_8">8</string>
+</resources>
